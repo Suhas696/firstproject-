@@ -1,0 +1,2 @@
+cd C:\Users\SMART COMPUTER\eclipse-workspace\firstproject
+mvn test
